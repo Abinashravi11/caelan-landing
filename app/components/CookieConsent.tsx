@@ -4,7 +4,7 @@ import Script from "next/script";
 import { useCallback, useEffect, useState } from "react";
 
 const STORAGE_KEY = "caelan-cookie-consent";
-const GA_MEASUREMENT_ID = "G-5VCC29HNTJ";
+const GA_MEASUREMENT_ID = "G-6B8WM5TE93";
 
 /** Dispatch this on window to reopen the banner (used by the footer link). */
 export const OPEN_COOKIE_PREFERENCES_EVENT = "caelan:open-cookie-preferences";
